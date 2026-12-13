@@ -234,10 +234,10 @@ a.sticky{
     .carusel img{
         height: 50px;
     }
-    .carusel img:nth-of-type(7){
+    .carusel img:nth-of-type(16n+7){
             width: 50px;
     }
-    .carusel img:nth-of-type(4){
+    .carusel img:nth-of-type(16n+4){
             height: 59px;
     }
     #about{
